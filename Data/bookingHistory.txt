@@ -1,0 +1,14 @@
+Ride 1:
+Pickup Location: HSR Layout
+Drop Location: KRPuram
+Time: 1:15
+Distance: 11.36 Km
+Car Type = Regular
+Price: Rs 90.90/-
+Ride 2:
+Pickup Location: HSR Layout
+Drop Location: KRPuram
+Time: 1:15
+Distance: 11.36 Km
+Car Type = Luxury
+Price: Rs 136.35/-
